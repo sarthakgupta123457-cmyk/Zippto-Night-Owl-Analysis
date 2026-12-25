@@ -1,0 +1,22 @@
+
+ZIPPT0 | CFO DECISION MEMO
+Date: 25 December 2026
+Subject: Midnight–4 AM delivery pilot (8-week readout)
+
+DECISION
+Do not scale the current midnight–4 AM offer nationally. Keep a tightly controlled, city/store-level pilot only where order density and economics can be improved. Do not treat the free-delivery experiment as proof that blanket fee waivers are profitable.
+
+THREE PIECES OF EVIDENCE
+1. Night unit economics are negative: contribution margin is ₹-24.36 per delivered night order versus ₹94.88 during the day. The night calculation includes ₹2,060,800 of night store fixed costs across 56 calendar nights, including store-nights with zero orders.
+2. Night demand has signs of habit but does not yet cover cost: 16.89% of post-launch delivered orders are night orders; 85.72% of night customers placed at least two night orders. Night AOV is ₹475.08, below day AOV ₹575.30.
+3. Free delivery increases night order frequency: 0.747 night orders per assigned user vs 0.650 in control (14.85% lift; bootstrap 95% CI 10.2% to 19.9%). But free delivery group CM per order is ₹71.88 vs ₹77.72; conversion is essentially unchanged (89.50% vs 89.46%, p=0.903).
+
+RISKS / CAVEATS
+- The free-delivery group has significantly higher night frequency, but lower contribution margin per order; incremental demand is not automatically incremental profit.
+- Weekly treatment lift declines from 36.6% in week 1 to -0.0% in week 8, consistent with a novelty/decay pattern. The week-8 effect is approximately flat.
+- Night on-time performance is 80.3% versus 66.6% in day; night refund rate is 2.72% versus 1.81%.
+- Fixed store costs are allocated across city night orders. Different allocation assumptions can move city-level CM, but the overall night loss remains material.
+- The analysis is observational for repeat/daytime behaviour; treatment inference depends on assignment integrity and delivered-order measurement. Monitor stock-outs, rider availability, safety, and customer support costs not represented in the cost sheet.
+
+NEXT ACTION
+Run a narrower density-led pilot: concentrate demand into fewer stores, test minimum basket / targeted delivery fees, improve AOV and rider utilization, and require positive fully-loaded night CM before expansion.

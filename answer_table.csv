@@ -1,0 +1,13 @@
+question,answer,value,query_logic
+1,Delivered orders after cleaning (all 16 weeks),316981,COUNT(*) FROM cleaned_delivered_orders_all_weeks
+2,Net GMV by city since launch (INR),"Bengaluru: ₹32,123,771.74; Mumbai: ₹29,164,027.49; Gurugram: ₹17,017,372.66; Hyderabad: ₹16,815,852.52",SUM(gmv - refund_gmv) GROUP BY city_clean ORDER BY net_gmv DESC
+3,Night orders share since launch (%),16.89,100 * SUM(CASE WHEN hour BETWEEN 0 AND 3 THEN 1 ELSE 0 END) / COUNT(*)
+4,AOV night / day since launch (INR),Night ₹475.08; Day ₹575.30,AVG(gmv) GROUP BY band
+5,On-time night / day since launch (%),Night 80.31%; Day 66.58%,100 * AVG(CASE WHEN delivered_minutes <= promised_minutes THEN 1 ELSE 0 END) GROUP BY band
+6,Contribution margin per order night / day (INR),Night ₹-24.36; Day ₹94.88,(net_revenue - rider - packaging - allocated night store cost) / orders
+7,City with most negative night CM/order,Hyderabad (₹-54.67/order),GROUP BY city; include all city night-store fixed costs in numerator
+8,Night repeat rate (%),85.72,100 * customers with >=2 night orders / customers with >=1 night order
+9,Refund rate night / day (%),Night 2.72%; Day 1.81%,100 * SUM(refund_gmv) / SUM(gmv) GROUP BY band
+10,Duplicate order rows removed,3702,COUNT(*) - COUNT(DISTINCT order_id) before dedupe
+11,Raw rows with UTC timestamps,102224,COUNT(*) WHERE created_at ends with 'Z'
+12,Night orders per assigned user; free vs control,Free 0.7467; Control 0.6501; lift 14.85%,night orders by group / all assigned users in each group

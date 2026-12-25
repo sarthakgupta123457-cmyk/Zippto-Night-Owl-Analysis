@@ -1,0 +1,10 @@
+issue,before_or_raw,after_or_retained,fix
+Raw rows,340249,336547,Deduplicated on order_id
+Duplicate order IDs (extra rows),3702,0,Keep one canonical record per order_id; UTC and IST mirrors map to same IST instant
+Exact duplicate rows,1133,0,Exact row duplicates are included in duplicate order-id removal
+UTC-stamped rows,102224,0,Legacy POS Z timestamps parsed as UTC then converted to Asia/Kolkata
+City labels,13,4,"Normalize case and map Bombay/Mumbai, Bangalore/BLR/Bengaluru, Gurgaon/Gurugram, Hyd/Hyderabad"
+Test orders,900,0,Exclude is_test = true
+Refund rows,10005,10005,Keep as separate negative rows; link -R rows to parent order_id and aggregate refund GMV
+Cancelled rows,8691,0,Exclude from delivered-order analysis
+Delivered rows,317851,316981,Exclude test deliveries; delivered analysis only
